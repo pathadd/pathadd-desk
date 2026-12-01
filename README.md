@@ -1,2 +1,41 @@
-# pathadd-desk
-100% offline Windows file &amp; full-text search, RapidOCR for screenshots &amp; scanned PDFs, metadata scrubber &amp; AES-GCM vault — pathadd.com/en/tools/desk/
+# PathAdd Desk
+
+**100% offline Windows 10/11 utility** for instant filename search, multi-core full-text search, offline RapidOCR (screenshots & scanned PDFs), disk cleanup, EXIF/PDF metadata scrubbing, and an AES-256-GCM password vault.
+
+- **Official Page**: [pathadd.com/en/tools/desk/](https://pathadd.com/en/tools/desk/) ([中文版](https://pathadd.com/zh/tools/desk/))
+- **Microsoft Store (v1.0.72.0)**: [apps.microsoft.com/detail/9ngrhkndbmc9](https://apps.microsoft.com/detail/9ngrhkndbmc9)
+- **Install via CLI**: `winget install 9NGRHKNDBMC9`
+- **Store Deep Link**: `ms-windows-store://pdp/?productid=9NGRHKNDBMC9`
+
+---
+
+## Key Capabilities (100% Local · Zero Cloud Uploads)
+
+1. **Smart SSD/HDD Scheduling & Millisecond Filename Search**
+   - Automatically detects SSD vs. HDD without admin elevation to pick the optimal scan strategy.
+   - Combines NTFS volume metadata with USN journal catch-up for millisecond case-insensitive lookup across millions of files.
+2. **Multi-Core Full-Text Content Search (SQLite FTS5 + ~1.5s Folder Watcher)**
+   - Trigram + CJK bigram indexing with snippet highlights.
+   - Covers plain text, PDFs, Office docs (`.docx`, `.xlsx`, `.pptx`, `.rtf`), source code, logs (≤50 MiB), PLC (`.st`, `.scl`, `.awl`, `.l5x`), FPGA/HDL (`.v`, `.sv`, `.vhd`, `.xdc`), and CNC/CAD text (`.nc`, `.gcode`, `.dxf`, `.step`), while skipping long Base64 blobs.
+   - Silent background monitoring updates indexed content ~1.5s after file changes.
+3. **Bundled Offline RapidOCR (Screenshots & Scanned PDFs)**
+   - Extract and index text locally from pasted screenshots, `.png`/`.jpg`/`.bmp` images, and scanned PDFs (≤32 MiB per file, up to 40 PDF pages) with CJK spacing normalization.
+4. **Disk Space Cleanup & Local Privacy Tools**
+   - Large-file discovery with safe Recycle Bin deletion.
+   - Pre-open file inspector & batch EXIF/GPS/C2PA/PDF metadata scrubber.
+   - 1 GiB local file encryption (`PAPFILE1`) and an offline **PBKDF2-SHA256 + AES-256-GCM password vault**.
+
+---
+
+## 7-Day Free Trial & Friendly Read-Only Grace Mode
+
+- **7-Day Full-Featured Trial**: Install from Microsoft Store and use full-disk indexing, content search, offline RapidOCR, and the local password vault right away.
+- **Read-Only Grace Mode**: After the 7-day trial ends, your existing data is never locked out—indexed search, password viewing/copying/backup, and personal credential decryption remain permanently available.
+- **Windows 10 Compatibility Note**: Supports Windows 10 (1809+) and Windows 11. On older Win10 builds (1809–21H2) where the web installer checks OS version, open the Microsoft Store app directly via `ms-windows-store://pdp/?productid=9NGRHKNDBMC9` or run `winget install 9NGRHKNDBMC9`.
+
+---
+
+## Feedback & Issues
+
+- Found a bug or want to request support for a file format? Open an [Issue](https://github.com/pathadd/pathadd-desk/issues) or email `pathadd.com@gmail.com` (`pathadd@163.com` for Chinese support).
+- More local-first web tools & browser extensions: **[pathadd.com/en/](https://pathadd.com/en/)** · **[github.com/pathadd/pathadd](https://github.com/pathadd/pathadd)**
