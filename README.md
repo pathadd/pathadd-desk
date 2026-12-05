@@ -5,6 +5,7 @@
 ![PathAdd Desk Instant Local File Search on Windows](https://pathadd.com/tools/desk/gallery/desk1-en.png)
 
 - **Official Page**: [pathadd.com/en/tools/desk/](https://pathadd.com/en/tools/desk/) ([中文版](https://pathadd.com/zh/tools/desk/))
+- **YouTube Walkthrough**: [English Demo](https://youtu.be/bJWKA-g-aTY) · [中文演示](https://youtu.be/FkEpyz9Pbok)
 - **Microsoft Store (v1.0.73.0)**: [apps.microsoft.com/detail/9ngrhkndbmc9](https://apps.microsoft.com/detail/9ngrhkndbmc9)
 - **Portable ZIP (Win x64)**: [pathadd-desk-1.0.73.0-win-x64-portable.zip](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)
 - **Install via CLI**: `winget install 9NGRHKNDBMC9`
