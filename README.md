@@ -2,13 +2,29 @@
 
 **100% offline Windows 10/11 utility** for instant filename search, multi-core full-text search, offline RapidOCR (screenshots & scanned PDFs), video text/subtitle search, disk cleanup, EXIF/PDF metadata scrubbing, and an AES-256-GCM password vault.
 
-![PathAdd Desk Offline RapidOCR and Local Full-Text Search on Windows](https://pathadd.com/tools/desk/good_ocr_en.png)
+![PathAdd Desk Instant Local File Search on Windows](https://pathadd.com/tools/desk/gallery/desk1-en.png)
 
 - **Official Page**: [pathadd.com/en/tools/desk/](https://pathadd.com/en/tools/desk/) ([中文版](https://pathadd.com/zh/tools/desk/))
 - **Microsoft Store (v1.0.73.0)**: [apps.microsoft.com/detail/9ngrhkndbmc9](https://apps.microsoft.com/detail/9ngrhkndbmc9)
 - **Portable ZIP (Win x64)**: [pathadd-desk-1.0.73.0-win-x64-portable.zip](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)
 - **Install via CLI**: `winget install 9NGRHKNDBMC9`
 - **Store Deep Link**: `ms-windows-store://pdp/?productid=9NGRHKNDBMC9`
+
+---
+
+## Screenshots Gallery
+
+| Full-Text Search (PDF, Office, Code, PLC & CAD) | Offline RapidOCR (Screenshots & Scanned PDFs) |
+| :---: | :---: |
+| ![PathAdd Desk Content Search](https://pathadd.com/tools/desk/gallery/indexd.png) | ![PathAdd Desk Offline RapidOCR](https://pathadd.com/tools/desk/gallery/orc-en.png) |
+
+| Video Text & Subtitle Search (Inline Playback) | Pre-Open File Inspector (Magic Bytes, Macros & SHA-256) |
+| :---: | :---: |
+| ![PathAdd Desk Video Search](https://pathadd.com/tools/desk/gallery/video1-search-en.png) | ![PathAdd Desk File Inspector](https://pathadd.com/tools/desk/gallery/file-inspector.png) |
+
+| Lossless EXIF/GPS & PDF Metadata Scrubber | Evidence Timeline & Offline Privacy Vault |
+| :---: | :---: |
+| ![PathAdd Desk Metadata Scrubber](https://pathadd.com/tools/desk/gallery/metadata-scrubber.png) | ![PathAdd Desk Evidence Timeline](https://pathadd.com/tools/desk/gallery/evidence-en.png) |
 
 ---
 
