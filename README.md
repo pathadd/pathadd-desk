@@ -1,6 +1,6 @@
 # PathAdd Desk
 
-**A private, local-first productivity workspace for Windows.** Search your local AI chat history, find any file by name, search inside documents, scanned pages and videos, then inspect, clean, protect and export what you find — without uploading your content.
+**A private, local-first productivity workspace for Windows and macOS.** Search your local AI chat history, find any file by name, search inside documents, scanned pages and videos, then inspect, clean, protect and export what you find — without uploading your content.
 
 ![PathAdd Desk local search workspace on Windows](https://pathadd.com/tools/desk/gallery/desk1-en.png)
 
@@ -73,16 +73,10 @@
 - **Document search**: Handles plain text, text-layer PDFs, Word/Excel/PowerPoint/RTF, source code, configuration and log files, plus engineering formats such as `.dxf`, `.step`, `.nc`, `.gcode`, `.st`, `.scl`, `.awl`, `.l5x`, `.v`, `.sv`, `.vhd` and `.xdc`. Log files are capped at 50 MiB per file, and long Base64 payloads are skipped during indexing.
 - **Offline OCR**: Processes PNG, JPG and BMP images and scanned PDFs up to 32 MiB per file and up to 40 PDF pages. It is designed for text recognition, not handwriting or damaged-image recovery.
 - **Video search**: Uses embedded or external subtitle tracks (`.srt`, `.vtt`, `.ass`), lyrics and OCR of on-screen text. Results depend on the quality of the subtitle or visible text.
-- **Platform**: Available for Windows 10 (1809+) and Windows 11 on x64. A macOS version is not yet available.
+- **Platform**: Available for Windows 10 (1809+) and Windows 11 on x64, and for macOS via the official DMG download.
 
 ---
 
-## Free Trial and Read-Only Grace Mode
-
-- **7-day full-featured trial**: Try full-disk indexing, AI chat search, content search, offline OCR and the local password vault.
-- **Your data stays accessible**: After the trial ends, indexed search, password viewing/copying/backup and decryption of your own credentials remain available in read-only mode. Existing data is never deleted to enforce a trial limit.
-
----
 
 ## Feedback and Support
 
